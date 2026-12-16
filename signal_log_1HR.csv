@@ -6736,3 +6736,8 @@ date,symbol,signal,price,average_5day,rsi,regime,macd,macd_signal,bb_upper,bb_lo
 2026-12-16 01:45,MSFT,STRONG BUY,nan,nan,23.8,CHOPPY,-19.782,-16.299,nan,nan,0,0,0,0,0,5,3,0,0,,2,1
 2026-12-16 01:45,NVDA,STRONG BUY,nan,nan,21.9,CHOPPY,-15.212,-14.937,nan,nan,0,0,0,0,0,7,2,0,0,,2,1
 2026-12-16 01:45,AMZN,STRONG SELL,nan,nan,51.0,CHOPPY,-0.859,-0.371,nan,nan,0,0,0,0,0,4,5,0,0,,0,2
+2026-12-16 13:00,AAPL,STRONG SELL,nan,nan,27.1,CHOPPY,-1.421,0.385,nan,nan,0,0,0,0,0,5,9,0,0,,1,2
+2026-12-16 13:00,MSFT,STRONG BUY,nan,nan,23.8,CHOPPY,-19.782,-16.299,nan,nan,0,0,0,0,0,10,1,0,0,,2,1
+2026-12-16 13:00,TSLA,STRONG SELL,nan,nan,42.1,CHOPPY,-6.213,-1.517,nan,nan,0,0,0,0,0,4,5,0,0,,0,2
+2026-12-16 13:00,NVDA,STRONG BUY,nan,nan,21.9,CHOPPY,-15.212,-14.937,nan,nan,0,0,0,0,0,8,4,0,0,,2,1
+2026-12-16 13:00,COIN,STRONG SELL,nan,nan,43.7,CHOPPY,-11.069,-12.21,nan,nan,0,0,0,0,0,4,9,0,0,,0,2
